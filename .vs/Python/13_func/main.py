@@ -49,4 +49,102 @@
 # print(result)
 
 
-def large_numbers(numbers: list)
+# def large_numbers(numbers: list)
+
+
+# number = 10
+# print(number)
+# number = 20
+# print(number)
+# number += 5
+# # print(number)
+# number = 15
+# print(f"число до функції = {number}")
+
+# def change_number():
+#     number = 20
+#     print(f"число після функції = {number}")
+
+# change_number()
+# print(f"Число після функції = {number}")
+
+global_number = 10
+
+
+def enclose_scope():
+    enclose_number = 15
+
+    def local_scope():
+        local_number = 20
+
+# print()
+# import random
+# print(random.random)
+
+
+
+# def calc(a=7, b=5):
+#     return a + b
+
+
+# sum_numbers = calc()
+# print(sum_numbers)
+
+# def calc(*numbers):
+#     result = 0
+#     for number in numbers:
+#         result += number
+
+#     return result
+
+# result = calc(2,4365,75,87,876,5,346,5,87,98,3,65)
+# print(result)
+
+
+# def test_func(**kwargs):
+    # print(kwargs)
+    # for key, value in kwargs.items():
+        # print(f"Змінна під назвою{key} та її значення {value}")
+# 
+# test_func(a = 2, b = 5, c= 257, d = 5, name = "alex")
+# 
+# def text_func(a, b
+#, *args, c = 5, d = 8, **kwargs):
+    # pass
+
+# 
+# text_func(1,2,3,4)
+# Написати функцію, яка приймає список чисел та повертає суму квадратів цих чисел.
+
+# def af(numbers: list[int]):
+#     result = 0
+#     for number in numbers:
+#         if str(number).isdigit():
+
+#             result += number * number
+
+#     return result
+# result = af([1,3,7,1,bool])
+# print(result)
+
+# def reverse_text(text: str) -> str:
+#     return text[::-1]
+
+# def af(number: int):
+#     result = 1
+#     while number > 1:
+#         result *=number
+#         number -= 1
+
+#     return result
+# result = af(1000)
+# print(result)
+
+
+
+def af(name: str, guests: int = 2):
+    if guests < 1:
+        return "кількість гостей має бути не менше одного"
+    return f"столик на прізвище {name} заброньовано на {guests} осіб"
+
+print(af("Дончук", 4))
