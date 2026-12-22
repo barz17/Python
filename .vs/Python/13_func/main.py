@@ -142,9 +142,42 @@ def enclose_scope():
 
 
 
-def af(name: str, guests: int = 2):
-    if guests < 1:
-        return "кількість гостей має бути не менше одного"
-    return f"столик на прізвище {name} заброньовано на {guests} осіб"
+# def af(name: str, guests: int = 2):
+#     if guests < 1:
+#         return "кількість гостей має бути не менше одного"
+#     return f"столик на прізвище {name} заброньовано на {guests} осіб"
 
-print(af("Дончук", 4))
+# print(af("Дончук", 4))
+
+
+
+# def a_plus_b(a, b):
+#     return a + b
+
+# result = 5 + (lambda a, b: a + b)(3, 4)
+# print(result)
+# func = (lambda a: a* a )(6)
+# print(func)
+
+# func = lambda x, y: (x + y) / 2
+# print(func(9, 5))
+
+
+# def my_func(x,y):
+#     return (x + y)/ 2
+
+# func = lambda c: c +273
+
+# import math
+
+# func = lambda a, b: math.sqrt(math.pow(a, 2) + math.pow(b, 2))
+# print(func(3,4))
+# func = lambda a, b: a%b == 0
+# print(func(12,3))
+
+# func = lambda a: a % 400 == 0 if a % 100 == 0 else a % 4
+# print(func(203000))
+
+
+func = lambda a, b: a if a > b else b
+print (func(5,3))
