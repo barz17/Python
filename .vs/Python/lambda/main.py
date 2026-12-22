@@ -54,6 +54,8 @@ for a in s:
     else:
         print(f"{a} не високосний")
 
+#я не знаю як по іншому(
+
 
 
 maxi = lambda a, b, c: max(a,b,c)
